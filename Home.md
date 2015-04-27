@@ -1,3 +1,5 @@
 Welcome to the ecg-kit wiki!
 
-You can read the documentation [here](http://ecg-kit.readthedocs.org/en/latest/index.html).
+You can read the documentation [here](http://ecg-kit.readthedocs.org/en/latest/index.html), or maybe you prefer to see some online demos on [Youtube](https://www.youtube.com/watch?v=8lJtkGhrqFw&list=PLlD2eDv5CIe9sA2atmnb-DX48FIRG46z7&index=1).
+
+You can say hello, give us feedback or report bugs in the [forum](https://groups.google.com/d/forum/ecgkit-users).
